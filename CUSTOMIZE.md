@@ -52,6 +52,7 @@ npm run check
 - Không có token: lệnh in thông báo và thoát 0, giữ nguyên `profile/data/github.json` cũ (nếu có) hoặc dùng sample data.
 - `profile/data/` nằm trong `.gitignore`; không commit số liệu thô. Trên GitHub Actions, workflow tự chạy fetch bằng `secrets.GITHUB_TOKEN`.
 - Muốn thử nhanh không gọi mạng: `node profile/fetch.mjs --dry-run`.
+- Lưu ý: token `gh` (OAuth của bạn) có thể thấy cả đóng góp private, nên Streak/Languages render local có thể lệch nhẹ so với public calendar; workflow dùng installation token chỉ thấy dữ liệu public. Bản do Actions commit (`634898a` trở đi) là bản chuẩn trên profile. Sau khi đã có commit đó, sửa `profile/config.json` rồi push là Actions tự fetch/render lại; không cần render local trước (nếu render local, hãy fetch lại và chấp nhận lệch nhỏ, hoặc để Actions ghi đè).
 
 ## 4. Git & GitHub
 
