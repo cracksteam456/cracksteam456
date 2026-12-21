@@ -32,14 +32,23 @@ export async function readPhotoGrid(root, config) {
 
   const corners = [lumAt(0, 0), lumAt(size - 1, 0), lumAt(0, size - 1), lumAt(size - 1, size - 1)];
   const bgLum = corners.reduce((a, b) => a + b, 0) / corners.length;
+  const allLum = [];
+  for (let y = 0; y < size; y++) {
+    for (let x = 0; x < size; x++) allLum.push(lumAt(x, y));
+  }
+  // Stretch the photo's own luminance range so faint avatars (light logos on a
+  // bright background) still produce all seven shades. Plain background stays empty.
+  const sorted = [...allLum].sort((a, b) => a - b);
+  const minLum = sorted[Math.min(sorted.length - 1, Math.floor(sorted.length * 0.02))];
+  const margin = 0.025;
+  const span = Math.max(0.06, bgLum - minLum - margin);
 
   const grid = [];
   for (let y = 0; y < size; y++) {
     const row = [];
     for (let x = 0; x < size; x++) {
       const lum = lumAt(x, y);
-      // Plain bright background becomes empty squares; darker pixels map to ink.
-      const ink = Math.max(0, Math.min(1, (bgLum - lum - 0.04) / Math.max(0.2, bgLum - 0.12)));
+      const ink = Math.max(0, Math.min(1, (bgLum - lum - margin) / span));
       row.push(ink < 0.12 ? -1 : Math.min(6, Math.floor(ink * 7)));
     }
     grid.push(row);

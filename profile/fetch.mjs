@@ -31,7 +31,7 @@ const query = `query ProfileData($login: String!) {
     login
     name
     followers { totalCount }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, orderBy: {field: STARGAZERS, direction: DESC}) {
+    repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false, orderBy: {field: STARGAZERS, direction: DESC}) {
       totalCount
       nodes {
         nameWithOwner

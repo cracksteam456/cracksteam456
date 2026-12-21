@@ -185,7 +185,7 @@ export function buildLanguageSegments(languages) {
   // Safety for pathological rounding: trim/pad from the largest bucket.
   if (left > 0) floors[0].pct += left;
   for (const x of floors) x.pct = Math.max(0, x.pct);
-  return floors.map((x) => ({ name: x.name, pct: x.pct, size: x.size }));
+  return floors.filter((x) => x.pct > 0).map((x) => ({ name: x.name, pct: x.pct, size: x.size }));
 }
 
 export function colorForLanguage(name) {

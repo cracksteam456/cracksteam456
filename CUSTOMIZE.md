@@ -1,6 +1,6 @@
 # Animated GitHub profile — customize & publish
 
-Bộ khung này dựng README cá nhân GitHub từ **16 thẻ SVG động** (mỗi thẻ có bản light + dark = 32 file) theo hướng dẫn "GitHub profile tự dựng lên từ những ô vuông". Không có JavaScript trong README; mọi chuyển động là CSS keyframes nằm trong SVG. Mặc định đang chạy bằng **sample data** (có nhãn `Sample data` trên Stats / Languages / Streak) và ảnh placeholder.
+Bộ khung này dựng README cá nhân GitHub từ các **thẻ SVG động** theo hướng dẫn "GitHub profile tự dựng lên từ những ô vuông". Không có JavaScript trong README; mọi chuyển động là CSS keyframes nằm trong SVG. Hiện tại: **13 thẻ = 26 file SVG** (header, about, stack, stats, languages, streak, projects-heading, 4 project, 1 link, footer), dùng dữ liệu thật của `cracksteam456` (fetch bằng token `gh` ngày 2026-12-21: 15 commits, 18 contributions, 3 public repos, 6 languages), avatar GitHub thật và 4 project thật (3 repo public + repo profile này). Nếu chưa có `profile/data/github.json`, render tự dùng sample data và gắn nhãn `Sample data` trên Stats / Languages / Streak.
 
 ## 1. Sửa thông tin của bạn
 
@@ -8,16 +8,16 @@ Chỉ sửa `profile/config.json`:
 
 | Trường | Ý nghĩa |
 |---|---|
-| `username` | GitHub username thật của bạn (dùng cho fetch và link placeholder) |
+| `username` | GitHub username: `cracksteam456` |
 | `name` | Tên ngắn hiển thị trên header, tối đa 8 ký tự A–Z/0–9 (pixel font 5×7) |
 | `role`, `location` | Dòng giới thiệu + nơi ở dưới tên |
 | `avatar` | Đường dẫn ảnh; mặc định `profile/assets/avatar.jpg` |
 | `about` | Mảng commit, **mới nhất trước**. Mỗi mục `{ "message", "date" }`; dòng đầu tự có `(HEAD -> main)` |
 | `stack` | Tối đa 16 tool; tên trùng title/slug của simple-icons sẽ có logo, tên lạ sẽ có ô chữ cái |
 | `projects` | Tối đa 4 project: `name`, `url`, `description`, `language`, `tags` (tối đa 3) |
-| `links` | `instagram`, `github`, `linkedin`, `email` (URL, email dùng `mailto:`) |
+| `links` | Hiện chỉ có `github` (các link khác không có trong profile GitHub). Thêm `instagram`, `linkedin`, `email` (email dùng `mailto:`) vào đây nếu bạn muốn thêm nút. |
 
-Ảnh đại diện: thay `profile/assets/avatar.jpg` bằng ảnh của bạn — **mặt rõ, nền sáng/trơn, crop vuông**. Script tự cắt vuông ở giữa rồi co thành lưới 40×40 ô. Nếu mặt chưa rõ, crop sát từ tóc tới cằm hơn. Có thể chạy `node profile/make-sample-avatar.mjs` để dựng lại ảnh minh hoạ placeholder (không phải người thật).
+Ảnh đại diện: `profile/assets/avatar.jpg` hiện là avatar GitHub thật (tải từ `avatars.githubusercontent.com`). Nếu muốn header là ảnh mặt, thay bằng ảnh của bạn — **mặt rõ, nền sáng/trơn, crop vuông**; script tự cắt vuông ở giữa rồi co thành lưới 40×40 ô. `avatar-placeholder.jpg` là ảnh minh hoạ do `node profile/make-sample-avatar.mjs` sinh ra (không phải người thật), giữ lại làm backup.
 
 Sau khi sửa:
 
@@ -53,20 +53,14 @@ npm run check
 - `profile/data/` nằm trong `.gitignore`; không commit số liệu thô. Trên GitHub Actions, workflow tự chạy fetch bằng `secrets.GITHUB_TOKEN`.
 - Muốn thử nhanh không gọi mạng: `node profile/fetch.mjs --dry-run`.
 
-## 4. Đưa lên GitHub (bạn tự push — tôi chưa push gì)
+## 4. Git & GitHub
 
-1. Tạo repo **public** mới trên GitHub, tên **đúng bằng username** của bạn, tích "Add a README file" (xem hướng dẫn gốc).
-2. Clone repo về rồi chép toàn bộ thư mục `github-profile` này vào (trừ `node_modules`, `profile/data`, `preview/server.pid`).
-3. Kiểm tra lần cuối, rồi:
-
-```powershell
-git add .
-git commit -m "New profile README"
-git push
-```
-
-4. Vào repo → tab **Actions** → workflow **Profile cards** tự chạy sau khi push (hoặc bấm **Run workflow**). Nếu push lỗi: **Settings → Actions → General → Workflow permissions → Read and write permissions** rồi chạy lại.
-5. Workflow chạy `fetch → render → check` mỗi ngày lúc 02:17 UTC, khi bạn push thay đổi trong `profile/` (trừ `profile/cards/`) và khi bấm tay. Nó chỉ commit khi `profile/cards/` hoặc `README.md` thay đổi, dùng built-in `GITHUB_TOKEN` với `permissions: contents: write`.
+- Repo: **https://github.com/cracksteam456/cracksteam456** (public, đúng tên username nên GitHub hiển thị README lên trang cá nhân).
+- Remote local: `origin` → `https://github.com/cracksteam456/cracksteam456.git`, nhánh `main`.
+- Đã push lần đầu lúc 2026-12-21 (commit `New profile README`).
+- Workflow **Profile cards** tự chạy sau khi push; theo dõi ở tab **Actions** của repo. Nếu workflow không push được: **Settings → Actions → General → Workflow permissions → Read and write permissions**.
+- Từ giờ, vì Actions có thể tự thêm commit cập nhật thẻ, trước khi sửa hãy chạy `git pull --rebase origin main`, rồi mới sửa `profile/config.json` → `npm run render` → commit → push. Nếu push bị từ chối vì remote có commit mới: `git pull --rebase origin main` rồi push lại.
+- Workflow chạy `fetch → render → check` mỗi ngày lúc 02:17 UTC, khi push thay đổi trong `profile/` (trừ `profile/cards/`) và khi bấm tay. Nó chỉ commit khi `profile/cards/` hoặc `README.md` thay đổi, dùng built-in `GITHUB_TOKEN` với `permissions: contents: write`.
 
 ## 5. Cấu trúc & lệnh
 

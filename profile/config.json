@@ -1,75 +1,72 @@
 {
-  "username": "your-username",
-  "name": "YOURNAME",
-  "role": "Full stack developer building playful, useful web tools",
-  "location": "Ho Chi Minh City, Vietnam",
+  "username": "cracksteam456",
+  "name": "CRACK456",
+  "role": "Building voice tools and web apps with Python and JavaScript",
+  "location": "Vietnam",
   "avatar": "profile/assets/avatar.jpg",
   "about": [
     {
-      "message": "building animated profile cards from SVG squares",
-      "date": "2026-12-21"
+      "message": "shipped voice-studio: Vietnamese voice previews on Colab",
+      "date": "2026-11-19"
     },
     {
-      "message": "learning local-first AI tooling and Rust",
-      "date": "2026-12-14"
+      "message": "built khophim-clone: Supabase catalog, PWA, SEO",
+      "date": "2026-11-09"
     },
     {
-      "message": "shipped a voice-controlled plugin for DeepSeek Harness",
-      "date": "2026-11-30"
+      "message": "published KhoPhim clone on GitHub Pages",
+      "date": "2026-11-09"
     },
     {
-      "message": "started building in public",
-      "date": "2024-01-08"
+      "message": "started building in public on GitHub",
+      "date": "2026-11-09"
     }
   ],
   "stack": [
-    "TypeScript",
-    "JavaScript",
-    "React",
-    "Next.js",
-    "Node.js",
     "Python",
-    "Docker",
-    "Git",
-    "GitHub",
-    "Figma",
-    "Tailwind CSS",
-    "PostgreSQL"
+    "Jupyter",
+    "Google Colab",
+    "Gradio",
+    "PyTorch",
+    "JavaScript",
+    "Node.js",
+    "HTML5",
+    "CSS",
+    "Supabase",
+    "GitHub Pages",
+    "Git"
   ],
   "projects": [
     {
-      "name": "animated-profile",
-      "url": "https://github.com/your-username/animated-profile",
-      "description": "A README made of animated SVG contribution squares, with zero JavaScript.",
-      "language": "TypeScript",
-      "tags": ["SVG", "Node.js", "GitHub Actions"]
-    },
-    {
-      "name": "local-voice",
-      "url": "https://github.com/your-username/local-voice",
-      "description": "Push-to-talk voice commands that stay on your machine, built on local Whisper.",
-      "language": "JavaScript",
-      "tags": ["Whisper", "MCP", "Offline"]
-    },
-    {
-      "name": "square-cli",
-      "url": "https://github.com/your-username/square-cli",
-      "description": "Turns any image into a tidy grid of rounded squares from your terminal.",
-      "language": "Rust",
-      "tags": ["CLI", "Image", "Tiny"]
-    },
-    {
-      "name": "pixel-notes",
-      "url": "https://github.com/your-username/pixel-notes",
-      "description": "A calm notes app with offline-first sync and a keyboard-only workflow.",
+      "name": "voice-studio",
+      "url": "https://github.com/cracksteam456/voice-studio",
+      "description": "Vietnamese OmniVoice Colab app with a curated voice preview library.",
       "language": "Python",
-      "tags": ["FastAPI", "SQLite", "Local-first"]
+      "tags": ["OmniVoice", "Colab", "Voice"]
+    },
+    {
+      "name": "khophim-clone",
+      "url": "https://github.com/cracksteam456/khophim-clone",
+      "description": "A clean HTML/CSS/JS movie site: Supabase catalog, multi-source player, PWA, SEO.",
+      "language": "JavaScript",
+      "tags": ["Supabase", "PWA", "SEO"]
+    },
+    {
+      "name": "cracksteam456.github.io",
+      "url": "https://github.com/cracksteam456/cracksteam456.github.io",
+      "description": "The KhoPhim clone running straight from GitHub Pages, with no build step.",
+      "language": "JavaScript",
+      "tags": ["GitHub Pages", "Static", "PWA"]
+    },
+    {
+      "name": "cracksteam456",
+      "url": "https://github.com/cracksteam456/cracksteam456",
+      "description": "This profile: an animated README built from SVG contribution squares and GitHub Actions.",
+      "language": "JavaScript",
+      "tags": ["SVG", "Node.js", "GitHub Actions"]
     }
   ],
   "links": {
-    "instagram": "https://instagram.com/your-username",
-    "github": "https://github.com/your-username",
-    "linkedin": "https://linkedin.com/in/your-username",
-    "email": "mailto:you@example.com"
+    "github": "https://github.com/cracksteam456"
   }
 }
