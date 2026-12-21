@@ -1,0 +1,7 @@
+node_modules/
+profile/data/
+preview/server.pid
+preview/preview-light-dark.png
+.playwright-mcp/
+.DS_Store
+*.log
