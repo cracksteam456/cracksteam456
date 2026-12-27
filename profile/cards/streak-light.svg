@@ -59,18 +59,18 @@
 <rect x="0.5" y="0.5" width="1279" height="391" rx="24" fill="#FBF3EC" stroke="#EAD3CC"/>
 <g><rect x="40" y="37" width="8" height="8" rx="2" fill="#E1141A"/><text x="58" y="46" class="mono" font-size="13" letter-spacing="2.2" fill="#7A5E5A">STREAK</text></g>
 <text x="44" y="112" class="mono" font-size="11" fill="#806763">Dec</text>
-<text x="74" y="112" class="mono" font-size="11" fill="#806763">Jan</text>
-<text x="134" y="112" class="mono" font-size="11" fill="#806763">Feb</text>
-<text x="194" y="112" class="mono" font-size="11" fill="#806763">Mar</text>
-<text x="269" y="112" class="mono" font-size="11" fill="#806763">Apr</text>
-<text x="329" y="112" class="mono" font-size="11" fill="#806763">May</text>
-<text x="404" y="112" class="mono" font-size="11" fill="#806763">Jun</text>
-<text x="464" y="112" class="mono" font-size="11" fill="#806763">Jul</text>
-<text x="524" y="112" class="mono" font-size="11" fill="#806763">Aug</text>
-<text x="599" y="112" class="mono" font-size="11" fill="#806763">Sep</text>
-<text x="659" y="112" class="mono" font-size="11" fill="#806763">Oct</text>
-<text x="719" y="112" class="mono" font-size="11" fill="#806763">Nov</text>
-<text x="794" y="112" class="mono" font-size="11" fill="#806763">Dec</text>
+<text x="59" y="112" class="mono" font-size="11" fill="#806763">Jan</text>
+<text x="119" y="112" class="mono" font-size="11" fill="#806763">Feb</text>
+<text x="179" y="112" class="mono" font-size="11" fill="#806763">Mar</text>
+<text x="254" y="112" class="mono" font-size="11" fill="#806763">Apr</text>
+<text x="314" y="112" class="mono" font-size="11" fill="#806763">May</text>
+<text x="389" y="112" class="mono" font-size="11" fill="#806763">Jun</text>
+<text x="449" y="112" class="mono" font-size="11" fill="#806763">Jul</text>
+<text x="509" y="112" class="mono" font-size="11" fill="#806763">Aug</text>
+<text x="584" y="112" class="mono" font-size="11" fill="#806763">Sep</text>
+<text x="644" y="112" class="mono" font-size="11" fill="#806763">Oct</text>
+<text x="704" y="112" class="mono" font-size="11" fill="#806763">Nov</text>
+<text x="779" y="112" class="mono" font-size="11" fill="#806763">Dec</text>
 <rect class="ys0" x="44" y="124" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys0" x="44" y="139" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys0" x="44" y="154" width="12" height="12" rx="3" fill="#F1E2DD"/>
@@ -387,24 +387,24 @@
 <rect class="ys20" x="704" y="199" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys20" x="704" y="214" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys20" x="719" y="124" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys20" x="719" y="139" width="12" height="12" rx="3" fill="#F1E2DD"/>
+<rect class="ys20" x="719" y="139" width="12" height="12" rx="3" fill="#F7C6BF"/>
 <rect class="ys20" x="719" y="154" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys20" x="719" y="169" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys20" x="719" y="184" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys20" x="719" y="199" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys20" x="719" y="214" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys21" x="734" y="124" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys21" x="734" y="139" width="12" height="12" rx="3" fill="#F7C6BF"/>
-<rect class="ys21" x="734" y="154" width="12" height="12" rx="3" fill="#F1E2DD"/>
+<rect class="ys21" x="734" y="139" width="12" height="12" rx="3" fill="#F1E2DD"/>
+<rect class="ys21" x="734" y="154" width="12" height="12" rx="3" fill="#E1141A"/>
 <rect class="ys21" x="734" y="169" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys21" x="734" y="184" width="12" height="12" rx="3" fill="#F1E2DD"/>
+<rect class="ys21" x="734" y="184" width="12" height="12" rx="3" fill="#E1141A"/>
 <rect class="ys21" x="734" y="199" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys21" x="734" y="214" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys21" x="749" y="124" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys21" x="749" y="139" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys21" x="749" y="154" width="12" height="12" rx="3" fill="#E1141A"/>
+<rect class="ys21" x="749" y="154" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys21" x="749" y="169" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys21" x="749" y="184" width="12" height="12" rx="3" fill="#E1141A"/>
+<rect class="ys21" x="749" y="184" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys21" x="749" y="199" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys21" x="749" y="214" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys22" x="764" y="124" width="12" height="12" rx="3" fill="#F1E2DD"/>
@@ -429,20 +429,14 @@
 <rect class="ys23" x="794" y="199" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys23" x="794" y="214" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys23" x="809" y="124" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys23" x="809" y="139" width="12" height="12" rx="3" fill="#F1E2DD"/>
+<rect class="ys23" x="809" y="139" width="12" height="12" rx="3" fill="#F08A80"/>
 <rect class="ys23" x="809" y="154" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys23" x="809" y="169" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys23" x="809" y="184" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys23" x="809" y="199" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys23" x="809" y="214" width="12" height="12" rx="3" fill="#F1E2DD"/>
 <rect class="ys23" x="824" y="124" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys23" x="824" y="139" width="12" height="12" rx="3" fill="#F08A80"/>
-<rect class="ys23" x="824" y="154" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys23" x="824" y="169" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys23" x="824" y="184" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys23" x="824" y="199" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<rect class="ys23" x="824" y="214" width="12" height="12" rx="3" fill="#F1E2DD"/>
-<g class="yt0"><rect x="732" y="137" width="16" height="16" rx="5" fill="#E1141A" fill-opacity="0.22"/><rect x="734" y="139" width="12" height="12" rx="3" fill="#E1141A"/></g>
+<g class="yt0"><rect x="717" y="137" width="16" height="16" rx="5" fill="#E1141A" fill-opacity="0.22"/><rect x="719" y="139" width="12" height="12" rx="3" fill="#E1141A"/></g>
 <text x="44" y="352" class="mono" font-size="11" letter-spacing="1.4" fill="#806763">LESS</text>
 <rect x="90" y="340" width="12" height="12" rx="3" fill="#F7C6BF"/>
 <rect x="109" y="340" width="12" height="12" rx="3" fill="#F08A80"/>
